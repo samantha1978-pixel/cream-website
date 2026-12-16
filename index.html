@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CREAM. — Pure Botanical Skincare &amp; Artisan Moisturizers</title>
+  <meta name="description" content="Discover CREAM., luxury botanical face creams, whipped barrier moisturizers, and restorative night balms crafted for radiant, deeply hydrated skin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>Complimentary shipping on orders over $60 &middot; Use code <strong>CREAM15</strong> for 15% off your first ritual</p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="#hero" class="brand-logo">CREAM<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#collection">Collection</a>
+        <a href="#finder">Cream Finder</a>
+        <a href="#ingredients">Botanicals</a>
+        <a href="#ritual">Daily Ritual</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search products">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="cart-btn" id="cartToggleBtn" aria-label="Open shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-drawer" id="searchDrawer" aria-hidden="true">
+      <div class="container search-inner">
+        <input type="search" id="searchInput" placeholder="Search creams, ingredients, skin concerns (e.g. ceramide, rose, barrier)..." aria-label="Search products" />
+        <button class="btn-text" id="clearSearchBtn">Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Small-Batch Botanical Formulations</span>
+          <h1>Velvet hydration, <em>crafted</em> by nature.</h1>
+          <p class="hero-subtitle">
+            Cold-pressed plant lipids, clinical-grade ceramides, and whipped botanicals designed to restore your skin barrier and leave a luminous, pillow-soft finish.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#collection" class="btn btn-primary">Shop the Collection</a>
+            <a href="#finder" class="btn btn-secondary">Find Your Cream</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>98%</strong>
+              <span>Reported softer skin in 7 days</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>100%</strong>
+              <span>Vegan &amp; refillable glass jars</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>4.9 &starf;</strong>
+              <span>Across 3,200+ glowing reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-frame">
+            <img src="assets/hero-cream.jpg" alt="CREAM luxury frosted glass jar surrounded by warm silk and botanical cream swirls" class="hero-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback hero-fallback">
+              <div class="jar-illustration">
+                <div class="jar-lid"></div>
+                <div class="jar-body">
+                  <span>CREAM.</span>
+                  <small>CLOUD BARRIER</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card floating-card-top">
+            <span class="pill-dot"></span>
+            <div>
+              <strong>Dermatologist Tested</strong>
+              <small>Zero synthetic fragrance</small>
+            </div>
+          </div>
+          <div class="floating-card floating-card-bottom">
+            <span class="rating-stars">&starf;&starf;&starf;&starf;&starf;</span>
+            <p>&ldquo;Melts right in like warm silk.&rdquo;</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Marquee -->
+    <section class="trust-strip" aria-label="Brand commitments">
+      <div class="marquee-track">
+        <span>Cold-Pressed Botanicals</span>
+        <span class="dot">&bull;</span>
+        <span>Cruelty-Free &amp; Vegan</span>
+        <span class="dot">&bull;</span>
+        <span>Refillable Glass Packaging</span>
+        <span class="dot">&bull;</span>
+        <span>Clinically Proven Hydration</span>
+        <span class="dot">&bull;</span>
+        <span>30-Day Glow Guarantee</span>
+        <span class="dot">&bull;</span>
+        <span>Cold-Pressed Botanicals</span>
+        <span class="dot">&bull;</span>
+        <span>Cruelty-Free &amp; Vegan</span>
+        <span class="dot">&bull;</span>
+        <span>Refillable Glass Packaging</span>
+        <span class="dot">&bull;</span>
+        <span>Clinically Proven Hydration</span>
+        <span class="dot">&bull;</span>
+        <span>30-Day Glow Guarantee</span>
+      </div>
+    </section>
+
+    <!-- Product Collection -->
+    <section class="section collection-section" id="collection">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">The Apothecary</span>
+            <h2>Signature Creams &amp; Balms</h2>
+          </div>
+          <div class="collection-controls">
+            <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filter creams by category">
+              <button class="filter-pill active" data-category="all">All</button>
+              <button class="filter-pill" data-category="day">Day Cream</button>
+              <button class="filter-pill" data-category="night">Night Repair</button>
+              <button class="filter-pill" data-category="eye">Eye &amp; Lip</button>
+              <button class="filter-pill" data-category="sets">Ritual Sets</button>
+            </div>
+            <select id="sortSelect" class="sort-select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Products injected dynamically by script.js -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p>No creams match your search or filter. Try resetting to explore our full collection.</p>
+          <button class="btn btn-secondary" id="resetFiltersBtn">Show All Creams</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Cream Finder Quiz -->
+    <section class="section finder-section" id="finder">
+      <div class="container">
+        <div class="finder-wrapper">
+          <div class="finder-intro">
+            <span class="eyebrow">Personalized Consultation</span>
+            <h2>Find Your Ideal Cream</h2>
+            <p>Select your skin profile below and our formulation engine will match you with the exact moisturizer your barrier craves.</p>
+            <div class="finder-steps-meta">
+              <div class="finder-step-badge">1. Skin Type</div>
+              <div class="finder-step-badge">2. Top Goal</div>
+              <div class="finder-step-badge">3. Texture</div>
+            </div>
+          </div>
+
+          <div class="finder-card">
+            <form id="creamFinderForm">
+              <div class="finder-group">
+                <label class="finder-label">1. How does your skin feel midday?</label>
+                <div class="choice-grid" data-group="skinType">
+                  <button type="button" class="choice-btn active" data-value="dry">Dry &amp; Tight</button>
+                  <button type="button" class="choice-btn" data-value="balanced">Balanced / Normal</button>
+                  <button type="button" class="choice-btn" data-value="sensitive">Sensitive &amp; Reactive</button>
+                  <button type="button" class="choice-btn" data-value="combination">Combination / Oily</button>
+                </div>
+              </div>
+
+              <div class="finder-group">
+                <label class="finder-label">2. What is your primary skin goal?</label>
+                <div class="choice-grid" data-group="goal">
+                  <button type="button" class="choice-btn active" data-value="barrier">Barrier Repair</button>
+                  <button type="button" class="choice-btn" data-value="glow">Dewy Plump Glow</button>
+                  <button type="button" class="choice-btn" data-value="firming">Overnight Renewal</button>
+                  <button type="button" class="choice-btn" data-value="brightening">Bright Eyes &amp; Smoothness</button>
+                </div>
+              </div>
+
+              <div class="finder-group">
+                <label class="finder-label">3. Preferred cream texture?</label>
+                <div class="choice-grid" data-group="texture">
+                  <button type="button" class="choice-btn active" data-value="whipped">Airy &amp; Whipped</button>
+                  <button type="button" class="choice-btn" data-value="rich">Rich &amp; Cocooning</button>
+                  <button type="button" class="choice-btn" data-value="velvet">Silky Balm</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="finder-result" id="finderResult">
+              <!-- Populated dynamically by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Botanical Ingredients Spotlight -->
+    <section class="section ingredients-section" id="ingredients">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Pure &amp; Potent</span>
+          <h2>Inside Every Jar</h2>
+          <p class="section-sub">Bio-available plant actives paired with skin-identical lipids for lasting hydration without heaviness.</p>
+        </div>
+
+        <div class="ingredients-layout">
+          <div class="ingredient-tabs" id="ingredientTabs" role="tablist">
+            <button class="ingredient-tab active" data-ingredient="squalane">
+              <span class="ing-num">01</span>
+              <div>
+                <strong>Olive Squalane &amp; Oat Lipids</strong>
+                <small>Deep barrier nourishment</small>
+              </div>
+            </button>
+            <button class="ingredient-tab" data-ingredient="ceramides">
+              <span class="ing-num">02</span>
+              <div>
+                <strong>Triple Bio-Ceramide Complex</strong>
+                <small>Locks in 72-hour moisture</small>
+              </div>
+            </button>
+            <button class="ingredient-tab" data-ingredient="bakuchiol">
+              <span class="ing-num">03</span>
+              <div>
+                <strong>Cold-Pressed Bakuchiol</strong>
+                <small>Gentle botanical retinol alternative</small>
+              </div>
+            </button>
+            <button class="ingredient-tab" data-ingredient="rose">
+              <span class="ing-num">04</span>
+              <div>
+                <strong>Damask Rose &amp; Hyaluronic</strong>
+                <small>Instant dew &amp; calm redness</small>
+              </div>
+            </button>
+          </div>
+
+          <div class="ingredient-detail-card" id="ingredientDetailCard">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AM / PM Ritual Section -->
+    <section class="section ritual-section" id="ritual">
+      <div class="container">
+        <div class="ritual-header">
+          <div>
+            <span class="eyebrow">How To Layer</span>
+            <h2>Your Daily Cream Ritual</h2>
+          </div>
+          <div class="ritual-toggle" role="group" aria-label="Select morning or evening ritual">
+            <button class="ritual-btn active" data-time="am">Morning Glow (AM)</button>
+            <button class="ritual-btn" data-time="pm">Evening Repair (PM)</button>
+          </div>
+        </div>
+
+        <div class="ritual-grid" id="ritualGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Real Skin Stories</span>
+          <h2>Loved by Thousands</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">&starf;&starf;&starf;&starf;&starf;</div>
+            <p class="review-quote">&ldquo;Cloud Whipped Day Cream completely rescued my winter skin. It feels weightless under sunscreen and leaves the softest satin glow.&rdquo;</p>
+            <div class="review-author">
+              <span class="avatar">AM</span>
+              <div>
+                <strong>Amara M.</strong>
+                <small>Verified Buyer &middot; Dry Skin</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">&starf;&starf;&starf;&starf;&starf;</div>
+            <p class="review-quote">&ldquo;Midnight Ceramide Recovery is pure magic. I wake up with calmer redness and zero dry patches around my nose.&rdquo;</p>
+            <div class="review-author">
+              <span class="avatar">CL</span>
+              <div>
+                <strong>Chloe L.</strong>
+                <small>Verified Buyer &middot; Sensitive Skin</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">&starf;&starf;&starf;&starf;&starf;</div>
+            <p class="review-quote">&ldquo;The packaging feels sculptural on my vanity, and the refill pods make restocking effortless. My skin has never looked healthier.&rdquo;</p>
+            <div class="review-author">
+              <span class="avatar">SR</span>
+              <div>
+                <strong>Sienna R.</strong>
+                <small>Verified Buyer &middot; Combination Skin</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter-section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="newsletter-text">
+            <span class="eyebrow">Join the Inner Circle</span>
+            <h2>Receive 15% off your first ritual</h2>
+            <p>Early access to seasonal small-batch creams, skincare notes, and complimentary refill perks.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required aria-label="Email address" />
+            <button type="submit" class="btn btn-primary">Unlock 15% Off</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">CREAM<span>.</span></a>
+        <p>Botanical skincare crafted in small batches with traceable plant lipids and refillable glass vessels.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#collection">All Creams</a></li>
+          <li><a href="#collection">Day Moisturizers</a></li>
+          <li><a href="#collection">Night Repair</a></li>
+          <li><a href="#finder">Cream Finder</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="#ingredients">Our Botanicals</a></li>
+          <li><a href="#ritual">Daily Rituals</a></li>
+          <li><a href="#reviews">Customer Stories</a></li>
+          <li><a href="#hero">Refill Program</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Care</h4>
+        <ul>
+          <li><span>hello@creambotanicals.com</span></li>
+          <li><span>Mon &ndash; Fri, 9am &ndash; 6pm</span></li>
+          <li><span>30-Day Glow Guarantee</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="yearSpan"></span> CREAM Botanicals. All rights reserved.</p>
+      <p>Crafted with care for conscious skin rituals.</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Bag (<span id="drawerCartCount">0</span>)</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Close bag">&times;</button>
+    </div>
+
+    <div class="shipping-meter">
+      <p id="shippingMessage">Add $60.00 more for complimentary shipping</p>
+      <div class="meter-track">
+        <div class="meter-fill" id="shippingFill"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items injected by script.js -->
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (try CREAM15)" aria-label="Promo code" />
+        <button type="button" class="btn btn-secondary btn-sm" id="applyPromoBtn">Apply</button>
+      </div>
+      <p class="promo-status" id="promoStatus"></p>
+
+      <div class="cart-summary-rows">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">$0.00</span>
+        </div>
+        <div class="summary-row" id="discountRow" hidden>
+          <span>Discount (15%)</span>
+          <span id="cartDiscount">-$0.00</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Estimated Total</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Complete Ritual Order</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Product Modal -->
+  <div class="modal-backdrop" id="quickViewBackdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-btn modal-close" id="closeModalBtn" aria-label="Close product details">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
